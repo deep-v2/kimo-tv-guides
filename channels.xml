@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="mi.tv" site_id="ar#24-7-canal-de-noticias" lang="es" xmltv_id="247CanaldeNoticias.ar@SD">24/7 Canal de Noticias</channel>
+  <channel site="mi.tv" site_id="cl#canal-24-hs-espana" lang="es" xmltv_id="24Horas.es@SD">Canal 24hs España</channel>
+  <channel site="mi.tv" site_id="hn#3abn-latino" lang="es" xmltv_id="3ABNLatino.us@SD">3ABN Latino</channel>
+  <channel site="mi.tv" site_id="ar#america-24" lang="es" xmltv_id="A24.ar@SD">A24</channel>
+  <channel site="mi.tv" site_id="ar#a-e-mundo" lang="es" xmltv_id="AELatinAmerica.us@South">A&amp;E</channel>
+  <channel site="mi.tv" site_id="ar#amc" lang="es" xmltv_id="AMCLatinAmerica.us@SD">AMC</channel>
+  <channel site="mi.tv" site_id="co#axn" lang="es" xmltv_id="AXNLatinAmerica.us@Andes">AXN</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#64dab1f835425100080e1e7b" lang="en" xmltv_id="AcapulcoShore.us@US">Acapulco Shore</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/br#61b790b985706b00072cb797" lang="pt" xmltv_id="AdrenalinaPuraTV.us@Brazil">Adrenalina Pura TV</channel>
+  <channel site="gatotv.com" site_id="agrotendencia_tv" lang="es" xmltv_id="AgrotendenciaTV.cr@SD">Canal Agrotendencia TV</channel>
+  <channel site="mi.tv" site_id="ar#america-2-capital" lang="es" xmltv_id="AmericaTV.ar@SD">América TV</channel>
+  <channel site="sat.tv" site_id="1#33#Angel TV Arabia" lang="en" xmltv_id="AngelTV.in@Arabia">Angel TV Arabia</channel>
+  <channel site="mi.tv" site_id="ar#animal-planet" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@SD">Animal Planet</channel>
+  <channel site="gatotv.com" site_id="antena_3" lang="es" xmltv_id="Antena3Internacional.es@SD">Canal Antena 3</channel>
+  <channel site="mi.tv" site_id="ar#argentinisima-satelital" lang="es" xmltv_id="ArgentinisimaSatelital.ar@SD">Argentinísima Satelital</channel>
+  <channel site="mi.tv" site_id="cl#az-cinema" lang="es" xmltv_id="AzCinema.mx@SD">Az Cinema</channel>
+  <channel site="mi.tv" site_id="ar#az-corazon" lang="es" xmltv_id="AzCorazon.mx@SD">Az Corazón</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-646fab0e43d6d6838db81a6a" lang="en" xmltv_id="BBCNews.uk@NorthAmerica">BBC News (North America)</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/br#5f4fb4cf605ddf000748e16f" lang="pt" xmltv_id="BabyFirst.us@Brazil">Babyfirst</channel>
+  <channel site="programacion.tcc.com.uy" site_id="296" lang="es" xmltv_id="CGTNSpanish.cn@SD">CGTN Español HD</channel>
+  <channel site="mi.tv" site_id="ar#cnn" lang="es" xmltv_id="CNNInternational.us@LatinAmerica">CNN</channel>
+  <channel site="mi.tv" site_id="ar#cnn-en-espanol" lang="es" xmltv_id="CNNenEspanol.us@SD">CNN en Español</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#604928d54a4f730007ff76bc" lang="en" xmltv_id="CSIenespanol.us@SD">CSI en Español</channel>
+  <channel site="mi.tv" site_id="ar#canal-10-de-cordoba" lang="es" xmltv_id="Canal10Cordoba.ar@SD">Canal 10</channel>
+  <channel site="mi.tv" site_id="ar#canal-c20-villa-maria" lang="es" xmltv_id="Canal20VillaMaria.ar@SD">Canal 20</channel>
+  <channel site="mi.tv" site_id="ar#26-tv" lang="es" xmltv_id="Canal26.ar@SD">Canal 26</channel>
+  <channel site="mi.tv" site_id="cl#canal-7" lang="es" xmltv_id="Canal7Jujuy.ar@SD">Canal 7</channel>
+  <channel site="mi.tv" site_id="ar#canal-luz" lang="es" xmltv_id="CanalLuz.ar@SD">Canal Luz</channel>
+  <channel site="mi.tv" site_id="ar#canal-orbe-21" lang="es" xmltv_id="CanalOrbe21.ar@SD">Canal Orbe 21</channel>
+  <channel site="mi.tv" site_id="cl#caracol-internacional" lang="es" xmltv_id="CaracolInternacional.co@SD">Caracol Internacional</channel>
+  <channel site="mi.tv" site_id="ar#cartoon-network" lang="es" xmltv_id="CartoonNetworkLatinAmerica.us@SouthAtlantic">Cartoon Network</channel>
+  <channel site="mi.tv" site_id="br#boomerang" lang="pt" xmltv_id="CartoonitoLatinAmerica.us@Brazil">Cartoonito</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5d8d164d92e97a5e107638d2" lang="en" xmltv_id="CineAdrenalina.us@SD">Cine adrenalina</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5f5136317aedfb0007016f93" lang="en" xmltv_id="CineAmor.us@SD">Cine Amor</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5cf968040ab7d8f181e6a68b" lang="en" xmltv_id="CinePremiere.us@SD">Cine Premiere</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5d8d180092e97a5e107638d3" lang="en" xmltv_id="CineTerror.us@US">Cine terror</channel>
+  <channel site="mi.tv" site_id="ar#cinecanal" lang="es" xmltv_id="Cinecanal.us@Panregional">Cinecanal</channel>
+  <channel site="mi.tv" site_id="ar#cinemax" lang="es" xmltv_id="CinemaxLatinAmerica.us@SD">Cinemax</channel>
+  <channel site="movistarplus.es" site_id="CLANTV" lang="es" xmltv_id="ClanInternacional.es@SD">Clan TVE</channel>
+  <channel site="programacion.tcc.com.uy" site_id="265" lang="es" xmltv_id="ClaroSports.mx@SD">Claro Sports HD</channel>
+  <channel site="mi.tv" site_id="ar#comedy-central" lang="es" xmltv_id="ComedyCentralLatinAmerica.us@Panregional">Comedy Central</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5ca671f215a62078d2ec0abf" lang="en" xmltv_id="ComedyCentralPlutoTV.us@US">Comedy Central Pluto TV</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/de#60c716084d842c00085f6e64" lang="de" xmltv_id="ComedyCentralSouthPark.us@Germany">Comedy Central South Park</channel>
+  <channel site="mi.tv" site_id="hn#cubavision" lang="es" xmltv_id="CubavisionInternacional.cu@SD">Cubavisión</channel>
+  <channel site="mi.tv" site_id="br#deutsche-welle" lang="de" xmltv_id="DW.de@Deutsch">DW (Deutsch+)</channel>
+  <channel site="mi.tv" site_id="ar#de-pelicula" lang="es" xmltv_id="DePeliculaLatinAmerica.mx@SD">De Película</channel>
+  <channel site="mi.tv" site_id="ar#dxtv" lang="es" xmltv_id="DeporTV.ar@SD">DeporTV</channel>
+  <channel site="mi.tv" site_id="ar#discovery" lang="es" xmltv_id="DiscoveryChannelLatinAmerica.us@South">Discovery Channel</channel>
+  <channel site="mi.tv" site_id="ar#discovery-home-and-health" lang="es" xmltv_id="DiscoveryHomeHealthLatinAmerica.mx@South">Discovery Home &amp; Health</channel>
+  <channel site="mi.tv" site_id="ar#discovery-kids" lang="es" xmltv_id="DiscoveryKidsLatinAmerica.us@Panregional">Discovery Kids</channel>
+  <channel site="mi.tv" site_id="ar#discovery-science" lang="es" xmltv_id="DiscoveryScienceLatinAmerica.us@SD">Discovery Science</channel>
+  <channel site="mi.tv" site_id="ar#discovery-hd-theater" lang="es" xmltv_id="DiscoveryTheaterLatinAmerica.us@SD">Discovery Theater</channel>
+  <channel site="mi.tv" site_id="ar#discovery-turbo" lang="es" xmltv_id="DiscoveryTurboLatinAmerica.us@Panregional">Discovery Turbo</channel>
+  <channel site="mi.tv" site_id="ar#discovery-world-hd" lang="es" xmltv_id="DiscoveryWorld.us@LatinAmerica">Discovery World</channel>
+  <channel site="mi.tv" site_id="ar#disney" lang="es" xmltv_id="DisneyChannelLatinAmerica.ar@South">Disney Channel</channel>
+  <channel site="gatotv.com" site_id="disney_junior_norte" lang="es" xmltv_id="DisneyJrLatinAmerica.ar@North">Canal Disney Junior (Norte)</channel>
+  <channel site="mi.tv" site_id="gt#distrito-comedia" lang="es" xmltv_id="DistritoComedia.mx@SD">Distrito Comedia</channel>
+  <channel site="mi.tv" site_id="ar#entertainment" lang="es" xmltv_id="ELatinAmerica.us@Andes">E!</channel>
+  <channel site="mi.tv" site_id="cl#espn-2" lang="es" xmltv_id="ESPN2LatinAmerica.us@Chile">ESPN 2</channel>
+  <channel site="mi.tv" site_id="cl#espn-3" lang="es" xmltv_id="ESPN3LatinAmerica.us@South">ESPN 3</channel>
+  <channel site="gatotv.com" site_id="espn_chile" lang="es" xmltv_id="ESPNLatinAmerica.us@Chile">Canal ESPN (Chile)</channel>
+  <channel site="mi.tv" site_id="ar#fox-sports-premium" lang="es" xmltv_id="ESPNPremium.ar@SD">FOX Sports Premium</channel>
+  <channel site="tvtv.us" site_id="10183" lang="en" xmltv_id="EWTN.us@English">EWTN</channel>
+  <channel site="mi.tv" site_id="ar#el-gourmet" lang="es" xmltv_id="ElGourmet.ar@South">El Gourmet</channel>
+  <channel site="mi.tv" site_id="ar#canal-9" lang="es" xmltv_id="ElNueve.ar@SD">Canal 9</channel>
+  <channel site="mi.tv" site_id="ar#el-trece" lang="es" xmltv_id="ElTrece.ar@SD">Canal 13</channel>
+  <channel site="mi.tv" site_id="ar#el-trece-satelital" lang="es" xmltv_id="ElTreceInternacionalLatinAmerica.ar@SD">Canal 13 (Satelital)</channel>
+  <channel site="mi.tv" site_id="ar#encuentro" lang="es" xmltv_id="Encuentro.ar@SD">Encuentro</channel>
+  <channel site="energeek.cl" site_id="EnerGeek Radio TV" lang="es" xmltv_id="EnerGeekRadio.cl@SD">EnerGeek Radio TV</channel>
+  <channel site="mi.tv" site_id="cl#enlace-tbn" lang="es" xmltv_id="Enlace.cr@SD">Enlace TBN</channel>
+  <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-60089d97f682a3002c34829d" lang="en" xmltv_id="EuronewsSpanish.fr@SD">Euronews Español</channel>
+  <channel site="mi.tv" site_id="ar#europa-europa" lang="es" xmltv_id="EuropaEuropa.ar@SD">Europa Europa</channel>
+  <channel site="i.mjh.nz" site_id="Plex/gb#64305451fc3be5947773c339-66628c68346b86608532dbcf" lang="en" xmltv_id="FIFAPlus.uk@English">FIFA+</channel>
+  <channel site="mi.tv" site_id="ar#fx" lang="es" xmltv_id="FXLatinAmerica.us@South">FX</channel>
+  <channel site="mi.tv" site_id="ar#film-arts" lang="es" xmltv_id="FilmArts.ar@Panregional">film&amp;arts</channel>
+  <channel site="mi.tv" site_id="ar#fox-sports-hd" lang="es" xmltv_id="FoxSports.ar@SD">FOX Sports HD</channel>
+  <channel site="mi.tv" site_id="ar#france-24-espanol" lang="es" xmltv_id="France24.fr@Spanish">France 24 en Español</channel>
+  <channel site="mi.tv" site_id="ar#el-garage" lang="es" xmltv_id="GarageTVLatinAmerica.ar@SD">El Garage Tv</channel>
+  <channel site="mi.tv" site_id="ar#golden" lang="es" xmltv_id="Golden.mx@Panregional">Golden</channel>
+  <channel site="mi.tv" site_id="ar#golden-edge" lang="es" xmltv_id="GoldenEdge.mx@Panregional">Golden Edge</channel>
+  <channel site="mi.tv" site_id="ar#hbo-2" lang="es" xmltv_id="HBO2LatinAmerica.us@SD">HBO 2</channel>
+  <channel site="mi.tv" site_id="ar#hbo-family" lang="es" xmltv_id="HBOFamilyLatinAmerica.us@SD">HBO Family</channel>
+  <channel site="mi.tv" site_id="cl#hbo" lang="es" xmltv_id="HBOLatinAmerica.us@SD">HBO</channel>
+  <channel site="mi.tv" site_id="ar#max" lang="es" xmltv_id="HBOMundiLatinAmerica.us@SD">HBO Mundi</channel>
+  <channel site="mi.tv" site_id="ar#hbo-plus-panamericano-hd" lang="es" xmltv_id="HBOPlusLatinAmerica.us@SD">HBO Plus (Panamericano HD)</channel>
+  <channel site="mi.tv" site_id="ar#max-up" lang="es" xmltv_id="HBOPopLatinAmerica.us@SD">HBO Pop</channel>
+  <channel site="mi.tv" site_id="ar#max-prime" lang="es" xmltv_id="HBOXtremeLatinAmerica.us@SD">HBO Xtreme</channel>
+  <channel site="mi.tv" site_id="ar#hgtv" lang="es" xmltv_id="HGTVLatinAmerica.us@Panregional">HGTV</channel>
+  <channel site="mi.tv" site_id="ar#htv" lang="es" xmltv_id="HTV.us@SD">HTV</channel>
+  <channel site="mi.tv" site_id="ar#hispan-tv" lang="es" xmltv_id="HispanTV.ir@SD">HispanTV</channel>
+  <channel site="mi.tv" site_id="ar#h2" lang="es" xmltv_id="History2LatinAmerica.us@Panregional">History 2</channel>
+  <channel site="mi.tv" site_id="ar#history" lang="es" xmltv_id="HistoryLatinAmerica.us@South">History</channel>
+  <channel site="mi.tv" site_id="ar#hola-tv" lang="es" xmltv_id="HolaTVLatinAmerica.us@SD">Hola TV</channel>
+  <channel site="reportv.com.ar" site_id="3315" lang="es" xmltv_id="IVC.ve@SD">IVC</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5cf96b8f4f1ca3f0629f4bf1" lang="en" xmltv_id="Investiga.us@SD">Investiga</channel>
+  <channel site="mi.tv" site_id="ar#investigation-discovery" lang="es" xmltv_id="InvestigationDiscoveryLatinAmerica.us@South">Investigation Discovery</channel>
+  <channel site="nuevosiglo.com.uy" site_id="KANAL D DRAMA" lang="es" xmltv_id="KanalDDrama.tr@SD">KANAL D DRAMA</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/br#5ffcc5130fd98c0007f2e216" lang="pt" xmltv_id="KenanKel.us@Brazil">Kenan &amp;amp; Kel</channel>
+  <channel site="mi.tv" site_id="ar#canal-de-las-estrellas" lang="es" xmltv_id="LasEstrellasLatinAmerica.mx@SD">Las Estrellas</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/es#61373f1a12dd9f00077dcd6f" lang="es" xmltv_id="LasTortugasNinja.us@Spain">Las Tortugas Ninja</channel>
+  <channel site="mi.tv" site_id="ar#lifetime" lang="es" xmltv_id="LifetimeLatinAmerica.us@Panregional">Lifetime</channel>
+  <channel site="i.mjh.nz" site_id="Roku/all#8ad68e46b0d35e61a7787b7042b61eb0" lang="en" xmltv_id="LoveThePlanet.es@ES">Love The Planet En Español</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5d14fd1a252d35decbc4080c" lang="en" xmltv_id="MTVBiggestPop.us@US">MTV Biggest Pop</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/fr#5f92b56a367e170007cd43f4" lang="fr" xmltv_id="MTVClassic.us@France">MTV CLASSICS</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/de#5caf330ea5068259a32320fd" lang="de" xmltv_id="MTVDating.us@Germany">MTV Dating</channel>
+  <channel site="mi.tv" site_id="ar#mtv" lang="es" xmltv_id="MTVLatinAmerica.us@Panregional">MTV</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5ca672f515a62078d2ec0ad2" lang="en" xmltv_id="MTVPlutoTV.us@US">MTV Pluto TV</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/de#5f9847fd513250000728a9a5" lang="de" xmltv_id="MTVRidiculousness.us@Germany">MTV Ridiculousness</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/de#5cffcf5686dfe15595fb3f56" lang="de" xmltv_id="MTVTeenMom.us@Germany">MTV Teen Mom</channel>
+  <channel site="mi.tv" site_id="ar#musictop" lang="es" xmltv_id="MusicTop.ar@SD">Musictop</channel>
+  <channel site="mi.tv" site_id="ar#net-tv" lang="es" xmltv_id="NETTV.ar@SD">Net TV</channel>
+  <channel site="mi.tv" site_id="cl#nhk-world-premium" lang="es" xmltv_id="NHKWorldPremium.jp@SD">NHK World Premium</channel>
+  <channel site="gatotv.com" site_id="ntn24_nuestra_tele_noticias" lang="es" xmltv_id="NTN24.co@SD">Canal NTN24 (Nuestra Tele Noticias 24 Horas)</channel>
+  <channel site="mi.tv" site_id="ar#national-geographic" lang="es" xmltv_id="NationalGeographicLatinAmerica.us@South">National Geographic</channel>
+  <channel site="i.mjh.nz" site_id="Foxtel/epg#NAT" lang="en" xmltv_id="NatureTime.ca@AU">Nature Time</channel>
+  <channel site="mi.tv" site_id="ar#nick-jr" lang="es" xmltv_id="NickJrLatinAmerica.us@South">Nick Jr.</channel>
+  <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-64d4e82ac5d4668c9cb7b5df" lang="en" xmltv_id="Novelisima.us@SD">Novelisima</channel>
+  <channel site="directv.com.uy" site_id="775#NTEL" lang="es" xmltv_id="NuestraTeleInternacional.co@SD">RCN Nuestra Tele</channel>
+  <channel site="mi.tv" site_id="cl#nuevo-tiempo" lang="es" xmltv_id="NuevoTiempo.br@SD">Nuevo Tiempo</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5f7790b3ed0c88000720b241" lang="en" xmltv_id="OnePiece.us@SD">One Piece</channel>
+  <channel site="mi.tv" site_id="ar#pakapaka" lang="es" xmltv_id="Pakapaka.ar@SD">Pakapaka</channel>
+  <channel site="mi.tv" site_id="ar#pasiones" lang="es" xmltv_id="PasionesLatinAmerica.us@SD">Pasiones</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dfcde52d28b09000a42d7a2" lang="es" xmltv_id="PlutoTVALaMexicana.us@LatAm">Pluto TV A La Mexicana</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#698a45156dc3c71eb1ba6599" lang="es" xmltv_id="PlutoTVAmoryMentiras.us@LatAm">Pluto TV Amor y Mentiras</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ca#68d25b620a0f3829b116bb6f" lang="en" xmltv_id="PlutoTVAnime.us@CA">Pluto TV Anime</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5ddc266f80e3550009136843" lang="es" xmltv_id="PlutoTVAventura.us@LatAm">Pluto TV Aventura</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dcb62e63d4d8f0009f36881" lang="es" xmltv_id="PlutoTVCineAccion.us@LatAm">Pluto TV Cine Acción</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#609059dc63be6e0007b4eca6" lang="es" xmltv_id="PlutoTVCineClasico.us@LatAm">Pluto TV Cine Clásico</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5f513564e4622a0007c578c0" lang="en" xmltv_id="PlutoTVCineComedia.us@US">Cine comedia</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#624af40c004f8000079b784d" lang="es" xmltv_id="PlutoTVCineCrimen.us@LatAm">Pluto TV Cine Crimen</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dcddfcb229eff00091b6bdf" lang="es" xmltv_id="PlutoTVCineDrama.us@LatAm">Pluto TV Cine Drama</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dcde437229eff00091b6c30" lang="es" xmltv_id="PlutoTVCineEstelar.us@LatAm">Pluto TV Cine Estelar</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dd6ddb30a1d8a000908ed4c" lang="es" xmltv_id="PlutoTVCineFamilia.us@LatAm">Pluto TV Cine Familia</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#6806d519fea7414f33f57016" lang="es" xmltv_id="PlutoTVCineInspirador.us@LatAm">Pluto TV Cine Inspirador</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dd7ea2aeab5230009986735" lang="es" xmltv_id="PlutoTVCineRomance.us@LatAm">Pluto TV Cine Romance</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5ddc4e8bcbb9010009b4e84f" lang="es" xmltv_id="PlutoTVCineSuspenso.us@LatAm">Pluto TV Cine Suspenso</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dd6d935d000120009bc1132" lang="es" xmltv_id="PlutoTVCompetencias.us@LatAm">Pluto TV Competencias</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dcde07af1c85b0009b18651" lang="es" xmltv_id="PlutoTVDeportes.us@LatAm">Pluto TV Deportes</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5ddc503ac7ef120009b101a2" lang="es" xmltv_id="PlutoTVDocumentales.us@LatAm">Pluto TV Documentales</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#6185a9a88b2ce30007de5128" lang="es" xmltv_id="PlutoTVDramasCoreanos.us@LatAm">Pluto TV Dramas Coreanos</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#6661d5424b10960008599fa3" lang="es" xmltv_id="PlutoTVDramasCoreanosTeen.us@LatAm">Pluto TV Dramas Coreanos Teen</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5ff3934600d4c7000733ff49" lang="es" xmltv_id="PlutoTVESports.us@LatAm">Pluto TV E-Sports</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dcde0657444a40009cd2422" lang="es" xmltv_id="PlutoTVEstilodeVida.us@LatAm">Pluto TV Estilo de Vida</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5de5758e1a30dc00094fcd6c" lang="es" xmltv_id="PlutoTVHistoria.us@LatAm">Pluto TV Historia</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5e8397936791b30007ebb5a7" lang="es" xmltv_id="PlutoTVHumor.us@LatAm">Pluto TV Humor</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dcde2ac4bc6c500094ab45b" lang="es" xmltv_id="PlutoTVJunior.us@LatAm">Pluto TV Junior</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dd6dae8ce788b0009eaf77b" lang="es" xmltv_id="PlutoTVKids.us@LatAm">Pluto TV Kids</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dcde2f53449c50009b2b4dc" lang="es" xmltv_id="PlutoTVMisterios.us@LatAm">Pluto TV Misterios</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-666e2178d91d13cb4c8cbb75" lang="en" xmltv_id="PlutoTVNaturaleza.us@SD">Naturaleza</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5cf96c0222df39f1a338d163" lang="en" xmltv_id="PlutoTVNovelas.us@US">Pluto TV Novelas</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#6474a7958e3c0a0008b97cae" lang="es" xmltv_id="PlutoTVNovelasdeMexico.us@LatAm">Pluto TV Novelas de México</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#686eed4c677f2f98b4a1ccd4" lang="es" xmltv_id="PlutoTVNovelasdeOtrosContinentes.us@LatAm">Pluto TV Novelas de Otros Continentes</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#6474a86917f5e100089a0c1c" lang="es" xmltv_id="PlutoTVNovelasdeVenezuela.us@LatAm">Pluto TV Novelas de Venezuela</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5defde6d6c07b50009cf0757" lang="es" xmltv_id="PlutoTVNuestroCine.us@LatAm">Pluto TV Nuestro Cine</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5e98b0447665f200078caded" lang="es" xmltv_id="PlutoTVPeleas.us@LatAm">Pluto TV Peleas</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ca#67922858b83355184c699699" lang="en" xmltv_id="PlutoTVReality.us@CA">Pluto TV Reality</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ca#66166cb1307fa30008f275e7" lang="en" xmltv_id="PlutoTVSciFi.us@CA">Pluto TV Sci-fi</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dcde1317578340009b751d0" lang="es" xmltv_id="PlutoTVSeries.us@LatAm">Pluto TV Series</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dd837642c6e9300098ad484" lang="es" xmltv_id="PlutoTVSeriesLatinas.us@LatAm">Pluto TV Series Latinas</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5de802659167b10009e7deba" lang="es" xmltv_id="PlutoTVSeriesRetro.us@LatAm">Pluto TV Series Retro</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#6479ff1c17f5e10008ad2797" lang="es" xmltv_id="PlutoTVSeriesdeAccion.us@LatAm">Pluto TV Series de Acción</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#655f626d57fe4a00085c7c3e" lang="es" xmltv_id="PlutoTVSeriesdeComedia.us@LatAm">Pluto TV Series de Comedia</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#655f62ff954b020008c91ec6" lang="es" xmltv_id="PlutoTVSeriesdeCrimen.us@LatAm">Pluto TV Series de Crimen</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#655f636d954b020008c93299" lang="es" xmltv_id="PlutoTVSeriesdeDrama.us@LatAm">Pluto TV Series de Drama</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#6806d570c178637410ae4962" lang="es" xmltv_id="PlutoTVSeriesdeOtrosContinentes.us@LatAm">Pluto TV Series de Otros Continentes</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#65662f8a2c46f300088a84cc" lang="es" xmltv_id="PlutoTVSeriesdeSciFi.us@LatAm">Pluto TV Series de Sci-Fi</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dd6dc7480e3550009133d4a" lang="es" xmltv_id="PlutoTVVelocidad.us@LatAm">Pluto TV Velocidad</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#5df265697ec3510009df1ef0" lang="es" xmltv_id="PlutoTVVidaReal.us@LatAm">Pluto TV Vida Real</channel>
+  <channel site="mi.tv" site_id="ar#quiero" lang="es" xmltv_id="QuieroMusicaenmiIdioma.ar@SD">Quiero</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6244f2d33ef43121e567cf13" lang="en" xmltv_id="RCNMas.co@SD">RCN Más</channel>
+  <channel site="gatotv.com" site_id="rcn_novelas" lang="es" xmltv_id="RCNNovelas.co@SD">Canal RCN Novelas</channel>
+  <channel site="mi.tv" site_id="ar#russia-today-hd" lang="es" xmltv_id="RTenEspanol.ru@SD">Russia Today HD</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/de#5e7cb84a172a0f0007da69e4" lang="de" xmltv_id="RedBullTV.at@SD">Red Bull TV</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/es#610c09219fc0430007a3fce6" lang="es" xmltv_id="Rugrats.us@Spain">Rugrats</channel>
+  <channel site="mi.tv" site_id="br#sonlife-broadcasting-network" lang="pt" xmltv_id="SBNTVInternational.us@SD">SonLife Broadcasting Network</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/ar#63a084934734f30007457b2c" lang="es" xmltv_id="SmithsonianChannelPlutoTV.us@LatAm">Smithsonian Channel Pluto TV</channel>
+  <channel site="mi.tv" site_id="ar#sony" lang="es" xmltv_id="SonyChannelAndes.us@SD">Sony</channel>
+  <channel site="programacion.tcc.com.uy" site_id="468" lang="es" xmltv_id="SonyMoviesLatinAmerica.us@SD">Sony Movies</channel>
+  <channel site="mi.tv" site_id="ar#space" lang="es" xmltv_id="Space.ar@Panregional">Space</channel>
+  <channel site="mi.tv" site_id="ar#fox" lang="es" xmltv_id="StarChannelLatinAmerica.us@South">Star Channel</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/us#5efbd39f8c4ce900075d7698" lang="en" xmltv_id="StarTrek.us@US">Star Trek</channel>
+  <channel site="mi.tv" site_id="ar#studio-universal" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@South">Studio Universal</channel>
+  <channel site="mi.tv" site_id="ar#tcm" lang="es" xmltv_id="TCMLatinAmerica.us@South">TCM</channel>
+  <channel site="mi.tv" site_id="ar#discovery-tlc" lang="es" xmltv_id="TLCLatinAmerica.us@South">TLC</channel>
+  <channel site="mi.tv" site_id="ar#tn" lang="es" xmltv_id="TN.ar@SD">TN</channel>
+  <channel site="mi.tv" site_id="ar#tnt" lang="es" xmltv_id="TNTLatinAmerica.us@South">TNT</channel>
+  <channel site="mi.tv" site_id="ar#tnt-series" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@South">TNT Series</channel>
+  <channel site="mi.tv" site_id="ar#tnt-sports" lang="es" xmltv_id="TNTSports.ar@HD">TNT Sports</channel>
+  <channel site="mi.tv" site_id="ar#tv-5" lang="es" xmltv_id="TV5MondeLatinAmerica.fr@SD">TV 5</channel>
+  <channel site="mi.tv" site_id="ar#tve" lang="es" xmltv_id="TVEInternacionalAmerica.es@SD">TVE</channel>
+  <channel site="i.mjh.nz" site_id="Plex/es#643054b1fc3be59477853717-65cd316a40ab06259e8168a0" lang="es" xmltv_id="TastemadeenEspanol.us@SD">Tastemade en Español</channel>
+  <channel site="mi.tv" site_id="ar#telehit-lat" lang="es" xmltv_id="TeleHit.mx@SD">Telehit</channel>
+  <channel site="mi.tv" site_id="ar#telefe" lang="es" xmltv_id="Telefe.ar@SD">Telefe</channel>
+  <channel site="mi.tv" site_id="br#telefe-internacional" lang="es" xmltv_id="TelefeInternacional.ar@SD">Telefe Internacional</channel>
+  <channel site="mi.tv" site_id="ar#telefe-rosario" lang="es" xmltv_id="TelefeRosario.ar@SD">Telefe Rosario</channel>
+  <channel site="gatotv.com" site_id="telehit_musica" lang="es" xmltv_id="TelehitMusica.mx@SD">Canal Telehit Música</channel>
+  <channel site="mi.tv" site_id="ar#telemax" lang="es" xmltv_id="Telemax.ar@SD">Telemax</channel>
+  <channel site="mi.tv" site_id="gt#telemicro" lang="es" xmltv_id="TelemicroInternacional.do@SD">Telemicro</channel>
+  <channel site="mi.tv" site_id="ar#telemundo" lang="es" xmltv_id="TelemundoInternacional.us@CentralAmerica">Telemundo Internacional</channel>
+  <channel site="mi.tv" site_id="ar#telesur" lang="es" xmltv_id="Telesur.ve@SD">teleSUR</channel>
+  <channel site="i.mjh.nz" site_id="Plex/ca#647f8d22a2fc3fadb4721685-67cbd471cc5136329877e098" lang="en" xmltv_id="TheNewDetectives.us@US">The New Detectives</channel>
+  <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6848269efd17cd629e5df2ea" lang="en" xmltv_id="TheWalkingDeadenEspanol.us@SD">The Walking Dead Espanol</channel>
+  <channel site="mi.tv" site_id="ar#tlnovelas" lang="es" xmltv_id="TlnovelasLatinAmerica.mx@SD">TLNovelas</channel>
+  <channel site="mi.tv" site_id="ar#tooncast" lang="es" xmltv_id="Tooncast.us@SD">Tooncast</channel>
+  <channel site="mi.tv" site_id="ar#tyc-sports" lang="es" xmltv_id="TyCSports.ar@SD">TyC Sports</channel>
+  <channel site="cableplus.com.uy" site_id="2541" lang="es" xmltv_id="UCL.uy@SD">UCL</channel>
+  <channel site="mi.tv" site_id="ar#universal-channel" lang="es" xmltv_id="UniversalTVLatinAmerica.us@South">Universal TV</channel>
+  <channel site="mi.tv" site_id="co#ve-plus-tv" lang="es" xmltv_id="VePlus.ve@Panregional">Ve Plus TV</channel>
+  <channel site="i.mjh.nz" site_id="Roku/all#cc04d77fd589a818cd036c850b6be867" lang="en" xmltv_id="VenevisionInternacional.ve@SD">Venevisión Internacional</channel>
+  <channel site="mi.tv" site_id="ar#volver" lang="es" xmltv_id="Volver.ar@SD">Volver</channel>
+  <channel site="mi.tv" site_id="ar#warner-channel" lang="es" xmltv_id="WarnerChannel.us@South">Warner Channel</channel>
+  <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-66ce3e009ac0b1441b19ca29" lang="en" xmltv_id="ZNation.us@SD">Z Nation</channel>
+  <channel site="programacion.tcc.com.uy" site_id="266" lang="es" xmltv_id="bitMeLatinAmerica.mx@SD">bitMe HD</channel>
+  <channel site="i.mjh.nz" site_id="PlutoTV/de#5e8b580a233dc90007f0cb9d" lang="de" xmltv_id="iCarly.us@Germany">iCarly</channel>
+</channels>
