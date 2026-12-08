@@ -5,6 +5,7 @@ Format: {"t": generated (unix s), "ch": {"<channel id>": [[start, stop, "title",
 Times are unix seconds (UTC). Only from 3 hours ago to 36 hours ahead are kept."""
 import json, os, re, time, datetime
 import xml.etree.ElementTree as ET
+from fix import fix
 
 
 def ts(s):
@@ -14,18 +15,6 @@ def ts(s):
     sign = 1 if off[0] == '+' else -1
     delta = datetime.timedelta(hours=int(off[1:3]), minutes=int(off[3:5]))
     return int((d.replace(tzinfo=datetime.timezone.utc) - sign * delta).timestamp())
-
-
-def fix(t):
-    """Repair accents some guide sites send broken: UTF-8 read as Latin-1 ("CÃ³digo"), or its first byte lost ("esp�­ritu")."""
-    if '�' in t:
-        t = re.sub('�([-¿])', lambda m: bytes([0xC3, ord(m.group(1))]).decode('utf-8', 'replace'), t).replace('�', '')
-    if re.search('[ÂÃ][-¿]', t):
-        try:
-            t = t.encode('latin-1').decode('utf-8')
-        except (UnicodeEncodeError, UnicodeDecodeError):
-            pass
-    return re.sub(r'\s+', ' ', t).strip(' -')
 
 
 now = time.time()
