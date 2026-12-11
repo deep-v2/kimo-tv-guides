@@ -77,6 +77,7 @@
   <channel site="mi.tv" site_id="ar#film-arts" lang="es" xmltv_id="FilmArts.ar@Panregional">film&amp;arts</channel>
   <channel site="mi.tv" site_id="ar#fox-sports-hd" lang="es" xmltv_id="FoxSports.ar@SD">FOX Sports HD</channel>
   <channel site="mi.tv" site_id="ar#france-24-espanol" lang="es" xmltv_id="France24.fr@Spanish">France 24 en Español</channel>
+  <channel site="mi.tv" site_id="ar#galicia-tv" lang="es" xmltv_id="GaliciaTVAmerica.es@SD">Galicia TV</channel>
   <channel site="mi.tv" site_id="ar#el-garage" lang="es" xmltv_id="GarageTVLatinAmerica.ar@SD">El Garage Tv</channel>
   <channel site="mi.tv" site_id="ar#golden" lang="es" xmltv_id="Golden.mx@Panregional">Golden</channel>
   <channel site="mi.tv" site_id="ar#golden-edge" lang="es" xmltv_id="GoldenEdge.mx@Panregional">Golden Edge</channel>
