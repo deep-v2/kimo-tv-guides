@@ -10,6 +10,7 @@
   <channel site="i.mjh.nz" site_id="PlutoTV/us#64dab1f835425100080e1e7b" lang="en" xmltv_id="AcapulcoShore.us@US">Acapulco Shore</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/br#61b790b985706b00072cb797" lang="pt" xmltv_id="AdrenalinaPuraTV.us@Brazil">Adrenalina Pura TV</channel>
   <channel site="gatotv.com" site_id="agrotendencia_tv" lang="es" xmltv_id="AgrotendenciaTV.cr@SD">Canal Agrotendencia TV</channel>
+  <channel site="mi.tv" site_id="ar#america-sports" lang="es" xmltv_id="AmericaSports.ar@SD">América Sports</channel>
   <channel site="mi.tv" site_id="ar#america-2-capital" lang="es" xmltv_id="AmericaTV.ar@SD">América TV</channel>
   <channel site="sat.tv" site_id="1#33#Angel TV Arabia" lang="en" xmltv_id="AngelTV.in@Arabia">Angel TV Arabia</channel>
   <channel site="mi.tv" site_id="ar#animal-planet" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@SD">Animal Planet</channel>
@@ -34,6 +35,7 @@
   <channel site="mi.tv" site_id="br#boomerang" lang="pt" xmltv_id="CartoonitoLatinAmerica.us@Brazil">Cartoonito</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5d8d164d92e97a5e107638d2" lang="en" xmltv_id="CineAdrenalina.us@SD">Cine adrenalina</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5f5136317aedfb0007016f93" lang="en" xmltv_id="CineAmor.us@SD">Cine Amor</channel>
+  <channel site="mi.tv" site_id="ar#incaa-tv" lang="es" xmltv_id="CineAr.ar@SD">CineAr</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5cf968040ab7d8f181e6a68b" lang="en" xmltv_id="CinePremiere.us@SD">Cine Premiere</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5d8d180092e97a5e107638d3" lang="en" xmltv_id="CineTerror.us@US">Cine terror</channel>
   <channel site="mi.tv" site_id="ar#cinecanal" lang="es" xmltv_id="Cinecanal.us@Panregional">Cinecanal</channel>
