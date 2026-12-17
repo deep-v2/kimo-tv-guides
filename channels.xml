@@ -16,6 +16,7 @@
   <channel site="mi.tv" site_id="ar#animal-planet" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@SD">Animal Planet</channel>
   <channel site="gatotv.com" site_id="antena_3" lang="es" xmltv_id="Antena3Internacional.es@SD">Canal Antena 3</channel>
   <channel site="mi.tv" site_id="ar#argentinisima-satelital" lang="es" xmltv_id="ArgentinisimaSatelital.ar@SD">Argentinísima Satelital</channel>
+  <channel site="gatotv.com" site_id="atreseries_internacional" lang="es" xmltv_id="AtreseriesInternacional.es@SD">Canal Atreseries (Internacional)</channel>
   <channel site="mi.tv" site_id="cl#az-cinema" lang="es" xmltv_id="AzCinema.mx@SD">Az Cinema</channel>
   <channel site="mi.tv" site_id="ar#az-corazon" lang="es" xmltv_id="AzCorazon.mx@SD">Az Corazón</channel>
   <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-646fab0e43d6d6838db81a6a" lang="en" xmltv_id="BBCNews.uk@NorthAmerica">BBC News (North America)</channel>
@@ -79,6 +80,7 @@
   <channel site="mi.tv" site_id="ar#film-arts" lang="es" xmltv_id="FilmArts.ar@Panregional">film&amp;arts</channel>
   <channel site="mi.tv" site_id="ar#fox-sports-hd" lang="es" xmltv_id="FoxSports.ar@SD">FOX Sports HD</channel>
   <channel site="mi.tv" site_id="ar#france-24-espanol" lang="es" xmltv_id="France24.fr@Spanish">France 24 en Español</channel>
+  <channel site="mi.tv" site_id="cl#funbox" lang="es" xmltv_id="FunBox.cl@SD">Funbox</channel>
   <channel site="mi.tv" site_id="ar#galicia-tv" lang="es" xmltv_id="GaliciaTVAmerica.es@SD">Galicia TV</channel>
   <channel site="mi.tv" site_id="ar#el-garage" lang="es" xmltv_id="GarageTVLatinAmerica.ar@SD">El Garage Tv</channel>
   <channel site="mi.tv" site_id="ar#golden" lang="es" xmltv_id="Golden.mx@Panregional">Golden</channel>
