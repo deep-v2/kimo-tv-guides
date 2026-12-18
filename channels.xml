@@ -16,6 +16,7 @@
   <channel site="mi.tv" site_id="ar#animal-planet" lang="es" xmltv_id="AnimalPlanetLatinAmerica.us@SD">Animal Planet</channel>
   <channel site="gatotv.com" site_id="antena_3" lang="es" xmltv_id="Antena3Internacional.es@SD">Canal Antena 3</channel>
   <channel site="mi.tv" site_id="ar#argentinisima-satelital" lang="es" xmltv_id="ArgentinisimaSatelital.ar@SD">Argentinísima Satelital</channel>
+  <channel site="mi.tv" site_id="ar#a3cine" lang="es" xmltv_id="Atrescine.es@SD">Atrescine</channel>
   <channel site="gatotv.com" site_id="atreseries_internacional" lang="es" xmltv_id="AtreseriesInternacional.es@SD">Canal Atreseries (Internacional)</channel>
   <channel site="mi.tv" site_id="cl#az-cinema" lang="es" xmltv_id="AzCinema.mx@SD">Az Cinema</channel>
   <channel site="mi.tv" site_id="ar#az-corazon" lang="es" xmltv_id="AzCorazon.mx@SD">Az Corazón</channel>
@@ -192,7 +193,6 @@
   <channel site="mi.tv" site_id="ar#tn" lang="es" xmltv_id="TN.ar@SD">TN</channel>
   <channel site="mi.tv" site_id="ar#tnt" lang="es" xmltv_id="TNTLatinAmerica.us@South">TNT</channel>
   <channel site="mi.tv" site_id="ar#tnt-series" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@South">TNT Series</channel>
-  <channel site="mi.tv" site_id="ar#tnt-sports" lang="es" xmltv_id="TNTSports.ar@HD">TNT Sports</channel>
   <channel site="mi.tv" site_id="ar#tv-5" lang="es" xmltv_id="TV5MondeLatinAmerica.fr@SD">TV 5</channel>
   <channel site="mi.tv" site_id="ar#tve" lang="es" xmltv_id="TVEInternacionalAmerica.es@SD">TVE</channel>
   <channel site="i.mjh.nz" site_id="Plex/es#643054b1fc3be59477853717-65cd316a40ab06259e8168a0" lang="es" xmltv_id="TastemadeenEspanol.us@SD">Tastemade en Español</channel>
