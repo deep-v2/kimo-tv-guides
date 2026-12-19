@@ -50,7 +50,6 @@
   <channel site="mi.tv" site_id="hn#cubavision" lang="es" xmltv_id="CubavisionInternacional.cu@SD">Cubavisión</channel>
   <channel site="mi.tv" site_id="br#deutsche-welle" lang="de" xmltv_id="DW.de@Deutsch">DW (Deutsch+)</channel>
   <channel site="mi.tv" site_id="ar#de-pelicula" lang="es" xmltv_id="DePeliculaLatinAmerica.mx@SD">De Película</channel>
-  <channel site="mi.tv" site_id="ar#dxtv" lang="es" xmltv_id="DeporTV.ar@SD">DeporTV</channel>
   <channel site="mi.tv" site_id="ar#discovery" lang="es" xmltv_id="DiscoveryChannelLatinAmerica.us@South">Discovery Channel</channel>
   <channel site="mi.tv" site_id="ar#discovery-home-and-health" lang="es" xmltv_id="DiscoveryHomeHealthLatinAmerica.mx@South">Discovery Home &amp; Health</channel>
   <channel site="mi.tv" site_id="ar#discovery-kids" lang="es" xmltv_id="DiscoveryKidsLatinAmerica.us@Panregional">Discovery Kids</channel>
@@ -174,7 +173,6 @@
   <channel site="i.mjh.nz" site_id="PlutoTV/ar#65662f8a2c46f300088a84cc" lang="es" xmltv_id="PlutoTVSeriesdeSciFi.us@LatAm">Pluto TV Series de Sci-Fi</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dd6dc7480e3550009133d4a" lang="es" xmltv_id="PlutoTVVelocidad.us@LatAm">Pluto TV Velocidad</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/ar#5df265697ec3510009df1ef0" lang="es" xmltv_id="PlutoTVVidaReal.us@LatAm">Pluto TV Vida Real</channel>
-  <channel site="mi.tv" site_id="ar#quiero" lang="es" xmltv_id="QuieroMusicaenmiIdioma.ar@SD">Quiero</channel>
   <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-6244f2d33ef43121e567cf13" lang="en" xmltv_id="RCNMas.co@SD">RCN Más</channel>
   <channel site="gatotv.com" site_id="rcn_novelas" lang="es" xmltv_id="RCNNovelas.co@SD">Canal RCN Novelas</channel>
   <channel site="mi.tv" site_id="ar#russia-today-hd" lang="es" xmltv_id="RTenEspanol.ru@SD">Russia Today HD</channel>
@@ -190,7 +188,6 @@
   <channel site="mi.tv" site_id="ar#studio-universal" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@South">Studio Universal</channel>
   <channel site="mi.tv" site_id="ar#tcm" lang="es" xmltv_id="TCMLatinAmerica.us@South">TCM</channel>
   <channel site="mi.tv" site_id="ar#discovery-tlc" lang="es" xmltv_id="TLCLatinAmerica.us@South">TLC</channel>
-  <channel site="mi.tv" site_id="ar#tn" lang="es" xmltv_id="TN.ar@SD">TN</channel>
   <channel site="mi.tv" site_id="ar#tnt" lang="es" xmltv_id="TNTLatinAmerica.us@South">TNT</channel>
   <channel site="mi.tv" site_id="ar#tnt-series" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@South">TNT Series</channel>
   <channel site="mi.tv" site_id="ar#tv-5" lang="es" xmltv_id="TV5MondeLatinAmerica.fr@SD">TV 5</channel>
