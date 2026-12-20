@@ -22,6 +22,7 @@
   <channel site="mi.tv" site_id="ar#az-corazon" lang="es" xmltv_id="AzCorazon.mx@SD">Az Corazón</channel>
   <channel site="i.mjh.nz" site_id="Plex/us#5e20b730f2f8d5003d739db7-646fab0e43d6d6838db81a6a" lang="en" xmltv_id="BBCNews.uk@NorthAmerica">BBC News (North America)</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/br#5f4fb4cf605ddf000748e16f" lang="pt" xmltv_id="BabyFirst.us@Brazil">Babyfirst</channel>
+  <channel site="mi.tv" site_id="ar#c5n" lang="es" xmltv_id="C5N.ar@SD">C5N</channel>
   <channel site="programacion.tcc.com.uy" site_id="296" lang="es" xmltv_id="CGTNSpanish.cn@SD">CGTN Español HD</channel>
   <channel site="mi.tv" site_id="ar#cnn" lang="es" xmltv_id="CNNInternational.us@LatinAmerica">CNN</channel>
   <channel site="mi.tv" site_id="ar#cnn-en-espanol" lang="es" xmltv_id="CNNenEspanol.us@SD">CNN en Español</channel>
