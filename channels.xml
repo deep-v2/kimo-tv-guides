@@ -71,7 +71,6 @@
   <channel site="mi.tv" site_id="ar#canal-9" lang="es" xmltv_id="ElNueve.ar@SD">Canal 9</channel>
   <channel site="mi.tv" site_id="ar#el-trece" lang="es" xmltv_id="ElTrece.ar@SD">Canal 13</channel>
   <channel site="mi.tv" site_id="ar#el-trece-satelital" lang="es" xmltv_id="ElTreceInternacionalLatinAmerica.ar@SD">Canal 13 (Satelital)</channel>
-  <channel site="mi.tv" site_id="ar#encuentro" lang="es" xmltv_id="Encuentro.ar@SD">Encuentro</channel>
   <channel site="energeek.cl" site_id="EnerGeek Radio TV" lang="es" xmltv_id="EnerGeekRadio.cl@SD">EnerGeek Radio TV</channel>
   <channel site="mi.tv" site_id="cl#enlace-tbn" lang="es" xmltv_id="Enlace.cr@SD">Enlace TBN</channel>
   <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-60089d97f682a3002c34829d" lang="en" xmltv_id="EuronewsSpanish.fr@SD">Euronews Español</channel>
@@ -126,7 +125,6 @@
   <channel site="directv.com.uy" site_id="775#NTEL" lang="es" xmltv_id="NuestraTeleInternacional.co@SD">RCN Nuestra Tele</channel>
   <channel site="mi.tv" site_id="cl#nuevo-tiempo" lang="es" xmltv_id="NuevoTiempo.br@SD">Nuevo Tiempo</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5f7790b3ed0c88000720b241" lang="en" xmltv_id="OnePiece.us@SD">One Piece</channel>
-  <channel site="mi.tv" site_id="ar#pakapaka" lang="es" xmltv_id="Pakapaka.ar@SD">Pakapaka</channel>
   <channel site="mi.tv" site_id="ar#pasiones" lang="es" xmltv_id="PasionesLatinAmerica.us@SD">Pasiones</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dfcde52d28b09000a42d7a2" lang="es" xmltv_id="PlutoTVALaMexicana.us@LatAm">Pluto TV A La Mexicana</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/ar#698a45156dc3c71eb1ba6599" lang="es" xmltv_id="PlutoTVAmoryMentiras.us@LatAm">Pluto TV Amor y Mentiras</channel>
