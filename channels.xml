@@ -12,9 +12,10 @@
   <channel site="gatotv.com" site_id="agrotendencia_tv" lang="es" xmltv_id="AgrotendenciaTV.cr@SD">Canal Agrotendencia TV</channel>
   <channel site="mi.tv" site_id="ar#america-sports" lang="es" xmltv_id="AmericaSports.ar@SD">América Sports</channel>
   <channel site="mi.tv" site_id="ar#america-2-capital" lang="es" xmltv_id="AmericaTV.ar@SD">América TV</channel>
-  <channel site="sat.tv" site_id="1#33#Angel TV Arabia" lang="en" xmltv_id="AngelTV.in@Arabia">Angel TV Arabia</channel>
+  <channel site="tv.mail.ru" site_id="2885" lang="ru" xmltv_id="AngelTV.in@Russian">Angel TV</channel>
   <channel site="gatotv.com" site_id="antena_3" lang="es" xmltv_id="Antena3Internacional.es@SD">Canal Antena 3</channel>
   <channel site="mi.tv" site_id="ar#argentinisima-satelital" lang="es" xmltv_id="ArgentinisimaSatelital.ar@SD">Argentinísima Satelital</channel>
+  <channel site="sky.com" site_id="IT#5298" lang="it" xmltv_id="ArirangTV.kr@HD">Arirang TV</channel>
   <channel site="mi.tv" site_id="ar#a3cine" lang="es" xmltv_id="Atrescine.es@SD">Atrescine</channel>
   <channel site="gatotv.com" site_id="atreseries_internacional" lang="es" xmltv_id="AtreseriesInternacional.es@SD">Canal Atreseries (Internacional)</channel>
   <channel site="mi.tv" site_id="cl#az-cinema" lang="es" xmltv_id="AzCinema.mx@SD">Az Cinema</channel>
@@ -190,7 +191,6 @@
   <channel site="mi.tv" site_id="ar#tnt-series" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@South">TNT Series</channel>
   <channel site="mi.tv" site_id="ar#tv-5" lang="es" xmltv_id="TV5MondeLatinAmerica.fr@SD">TV 5</channel>
   <channel site="mi.tv" site_id="ar#tve" lang="es" xmltv_id="TVEInternacionalAmerica.es@SD">TVE</channel>
-  <channel site="i.mjh.nz" site_id="Plex/es#643054b1fc3be59477853717-65cd316a40ab06259e8168a0" lang="es" xmltv_id="TastemadeenEspanol.us@SD">Tastemade en Español</channel>
   <channel site="mi.tv" site_id="ar#telehit-lat" lang="es" xmltv_id="TeleHit.mx@SD">Telehit</channel>
   <channel site="mi.tv" site_id="ar#telefe" lang="es" xmltv_id="Telefe.ar@SD">Telefe</channel>
   <channel site="mi.tv" site_id="br#telefe-internacional" lang="es" xmltv_id="TelefeInternacional.ar@SD">Telefe Internacional</channel>
