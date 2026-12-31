@@ -186,6 +186,7 @@
   <channel site="mi.tv" site_id="ar#studio-universal" lang="es" xmltv_id="StudioUniversalLatinAmerica.us@South">Studio Universal</channel>
   <channel site="mi.tv" site_id="ar#tcm" lang="es" xmltv_id="TCMLatinAmerica.us@South">TCM</channel>
   <channel site="mi.tv" site_id="ar#discovery-tlc" lang="es" xmltv_id="TLCLatinAmerica.us@South">TLC</channel>
+  <channel site="mi.tv" site_id="ar#tn" lang="es" xmltv_id="TN.ar@SD">TN</channel>
   <channel site="mi.tv" site_id="ar#tnt" lang="es" xmltv_id="TNTLatinAmerica.us@South">TNT</channel>
   <channel site="mi.tv" site_id="ar#tnt-series" lang="es" xmltv_id="TNTSeriesLatinAmerica.us@South">TNT Series</channel>
   <channel site="mi.tv" site_id="ar#tv-5" lang="es" xmltv_id="TV5MondeLatinAmerica.fr@SD">TV 5</channel>
