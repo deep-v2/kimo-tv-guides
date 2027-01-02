@@ -122,7 +122,6 @@
   <channel site="mi.tv" site_id="ar#nick-jr" lang="es" xmltv_id="NickJrLatinAmerica.us@South">Nick Jr.</channel>
   <channel site="i.mjh.nz" site_id="Plex/au#697140a85d851f5e69414688-64d4e82ac5d4668c9cb7b5df" lang="en" xmltv_id="Novelisima.us@SD">Novelisima</channel>
   <channel site="directv.com.uy" site_id="775#NTEL" lang="es" xmltv_id="NuestraTeleInternacional.co@SD">RCN Nuestra Tele</channel>
-  <channel site="mi.tv" site_id="cl#nuevo-tiempo" lang="es" xmltv_id="NuevoTiempo.br@SD">Nuevo Tiempo</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/us#5f7790b3ed0c88000720b241" lang="en" xmltv_id="OnePiece.us@SD">One Piece</channel>
   <channel site="mi.tv" site_id="ar#pasiones" lang="es" xmltv_id="PasionesLatinAmerica.us@SD">Pasiones</channel>
   <channel site="i.mjh.nz" site_id="PlutoTV/ar#5dfcde52d28b09000a42d7a2" lang="es" xmltv_id="PlutoTVALaMexicana.us@LatAm">Pluto TV A La Mexicana</channel>
